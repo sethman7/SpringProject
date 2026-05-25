@@ -1,4 +1,4 @@
-package studio.thinkground.testproject.dto;
+package studio.thinkground.testproject.data.dto;
 
 public class MemberDTO {
 

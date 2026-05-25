@@ -3,7 +3,7 @@ package studio.thinkground.testproject.controller;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
-import studio.thinkground.testproject.dto.MemberDTO;
+import studio.thinkground.testproject.data.dto.MemberDTO;
 
 import java.util.Map;
 
